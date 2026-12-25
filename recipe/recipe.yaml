@@ -1,5 +1,5 @@
 context:
-  version: "1.11.0"
+  version: "1.12.0"
 
 package:
   name: communique
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/jdx/communique/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: aeacdf0e22c546fbc9b26569aeb9be1ce512b29778a9f40d4b480adb2045e5eb
+  sha256: d84503c7e6d0dea0c482aee7de4a57a256bb5e22715403cdd4189ced335440b7
 
 build:
   number: 0
